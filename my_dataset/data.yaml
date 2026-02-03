@@ -1,0 +1,5 @@
+train: C:/Users/darab/OneDrive/Desktop/dim_reader_final/my_dataset/images/train
+val: C:/Users/darab/OneDrive/Desktop/dim_reader_final/my_dataset/images/val
+
+nc: 1
+names: ['dimension']
